@@ -1,0 +1,354 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7f5;
+  color: #202d28;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.sidebar {
+  position: fixed;
+  width: 230px;
+  inset: 0 auto 0 0;
+  background: white;
+  padding: 28px 20px;
+  border-right: 1px solid #e6ece8;
+}
+
+.sidebar h2 {
+  color: #176b50;
+  font-size: 23px;
+  margin: 0 0 45px;
+}
+
+.menu-title, .eyebrow {
+  color: #8a9890;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.menu {
+  padding: 14px;
+  margin: 8px 0;
+  color: #68766f;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.menu.active {
+  color: #176b50;
+  background: #e9f5ee;
+  font-weight: bold;
+}
+
+.profile {
+  position: absolute;
+  bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.avatar {
+  background: #dff0e6;
+  color: #176b50;
+  padding: 12px 15px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.profile small {
+  display: block;
+  color: #89968e;
+  margin-top: 5px;
+}
+
+.main {
+  margin-left: 230px;
+  padding: 32px;
+  max-width: 1600px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  font-size: 30px;
+  margin: 7px 0;
+}
+
+.eyebrow {
+  margin: 0;
+}
+
+.date {
+  background: white;
+  border: 1px solid #e5ebe7;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 13px;
+}
+
+.hero {
+  padding: 30px;
+  border-radius: 15px;
+  background: linear-gradient(120deg, #124e3d, #21805e);
+  color: white;
+}
+
+.hero p {
+  color: #b9dfcc;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.hero h2 {
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.hero span {
+  font-size: 13px;
+  color: #d6e9df;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 22px 0;
+}
+
+.stat, .card {
+  background: white;
+  border: 1px solid #e6ece8;
+  border-radius: 12px;
+  padding: 22px;
+  min-width: 0;
+}
+
+.stat p, .muted {
+  color: #87938c;
+  font-size: 13px;
+}
+
+.stat h2 {
+  font-size: 26px;
+  overflow-wrap: anywhere;
+}
+
+.stat small {
+  color: #929d96;
+}
+
+.green {
+  color: #168557 !important;
+}
+
+.red {
+  color: #d25259 !important;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: minmax(230px, 0.85fr) minmax(0, 1.4fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+}
+
+.card > .muted {
+  margin-bottom: 24px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+input, select {
+  border: 1px solid #e0e7e2;
+  background: #fbfcfb;
+  padding: 12px;
+  border-radius: 7px;
+  margin-bottom: 17px;
+  width: 100%;
+  outline-color: #21805e;
+}
+
+form button {
+  border: 0;
+  padding: 13px;
+  background: #176b50;
+  color: white;
+  border-radius: 7px;
+  font-weight: bold;
+}
+
+form button:hover {
+  background: #10523d;
+}
+
+.list-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.list-heading span {
+  background: #f0f4f1;
+  padding: 7px;
+  border-radius: 6px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.transaction {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid #edf0ed;
+}
+
+.transaction:last-child {
+  border-bottom: 0;
+}
+
+.transaction-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #fff0ef;
+  color: #d25259;
+  flex-shrink: 0;
+  font-size: 19px;
+}
+
+.transaction-icon.income {
+  background: #e8f6ee;
+  color: #168557;
+}
+
+.transaction-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.transaction-info strong, .transaction-amount strong {
+  display: block;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.transaction-info small {
+  display: block;
+  color: #929d96;
+  margin-top: 5px;
+}
+
+.transaction-amount {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.delete {
+  border: 0;
+  color: #9aa49d;
+  background: transparent;
+  padding: 6px 0 0;
+  font-size: 11px;
+}
+
+.delete:hover {
+  color: #d25259;
+}
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #929d96;
+  font-size: 11px;
+}
+
+@media (max-width: 950px) {
+  .sidebar {
+    width: 190px;
+  }
+
+  .main {
+    margin-left: 190px;
+    padding: 20px;
+  }
+
+  .content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    position: static;
+    width: 100%;
+    padding: 16px;
+  }
+
+  .sidebar h2 {
+    margin: 0;
+  }
+
+  .menu-title, .menu, .profile {
+    display: none;
+  }
+
+  .main {
+    margin: 0;
+    padding: 15px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 22px;
+  }
+
+  .hero h2 {
+    font-size: 25px;
+  }
+
+  .stat, .card {
+    padding: 17px;
+  }
+}
